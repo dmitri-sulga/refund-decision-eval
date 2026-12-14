@@ -17,6 +17,10 @@
 **Who did what.** The author set the task and directed the work, run on his own laptop, through an AI coding assistant, and decided to publish the result as it came out. He chose to label all 100 complaints of the labelling sample himself rather than a smaller set, labelled them blind, and after the lock went through all 24 disagreements of judge v1 on DEV that the assistant had sorted one by one (the other 77 carry only a category) on a second screen in about 15 minutes from the first answer to the last (median 32 s between answers): he confirmed 16 drafted readings, changed 8 and left no notes. The AI coding assistant chose the data and the label and wrote or drafted the code (after the held-out run also the SQL queries in [`sql/`](sql/), which it chose and wrote when the author asked for an SQL section), the prompts, the gaming rewrites, the defence and the first reading of the 101 DEV disagreements, 77 of which no person has confirmed. It wrote the rules that were frozen before the held-out run and started that run and, after the lock, the run of the judges on the labelled sample. The reviews named in [`docs/deviations.md`](docs/deviations.md) were separate AI-agent sessions, not people, and there is no independent second author. Where a code comment says "by hand" (for example the issuer alias list in `src/judge/baselines.py`), it means a fixed list written into the code by that assistant.
 <!-- END who -->
 
+## Side experiments
+
+I directed a separate series of [exploratory experiments on model responses](experiments/README.md).
+
 ## Held-out result and the frozen claims
 
 <!-- BEGIN headline -->
@@ -76,7 +80,6 @@ Only the claims above were frozen before the run. Everything in this section is 
 - **Realistic against optimistic** (plan item 9; full table in the report's Estimates): TF-IDF automates 11.6% at 93.1% on held-out at the frozen threshold, 10.0% at 90.0% on DEV where the threshold was chosen, and 14.0% at 91.4% with the best threshold chosen on the held-out split itself; the LLM configurations automate nothing in any of the three.
 - **Not tried**: few-shot examples, giving the LLM the issuer's payout rate, a larger or hosted model on the held-out split (added later, the same prompts ran on other local and on hosted models, on DEV and the labelled sample only), a label written by trained agents under a written policy. **Not measured**: handle time, money, customer outcomes, appeal rate, chargeback reason codes and scheme deadlines, billing-error time limits, who is accountable, whether a reviewer can use the output. **Before trying again**: a label that says what should have happened under a written policy, set by trained agents, not how a company closed a regulator complaint; the system of record beside the claimant's text (the transaction, the merchant's response, the amount, the scheme deadlines); handle time and money measured for the person and for the system on the same cases; an attack set written by someone other than the defence author and held out from tuning, with the claimant's text read as evidence and never as an instruction; and enough cases in the automated slice that the lower end of its interval, not the estimate, clears the target.
 <!-- END practice -->
-
 ## A person's blind labels
 
 <!-- BEGIN human -->
@@ -166,7 +169,6 @@ Each figure in this section says whether the plan registered it. Figures marked 
 
 In the full report: the run record; per cell, malformed answers, seconds per call, agreement with the study model and the figures against the person; the corrected intervals; what the design can detect; and, marked as computed after the results were seen, the registered outputs the registered code leaves out ([Other local models detail](results/report.md#other-local-models-detail)).
 <!-- END other_local_models -->
-
 ## Hosted arm (Amendment 2; added later, exploratory)
 
 <!-- BEGIN hosted_arm -->
@@ -222,7 +224,6 @@ In the table, "Pays" is out of 200 on DEV, where the companies paid 60, and out 
 
 In the full report: the run record; per cell, seconds per call, agreement with the study model and the second reading against the person; and, marked as computed after the results were seen, the registered outputs the registered code leaves out ([Hosted arm detail](results/report.md#hosted-arm-detail)).
 <!-- END hosted_arm -->
-
 ## Freeze and what it proves
 
 <!-- BEGIN freeze_record -->
@@ -241,7 +242,6 @@ What this shows: by the time of the last revision, 2 minutes 17 seconds before t
 
 Answer files at the run commit `81f37e5`, recorded after the run (they were not in the run marker): `results/cache/responses.jsonl` 2,526,410 bytes, SHA-256 `2c1364119eedf0b5...`; `results/cache/replays.jsonl` 1,617,642 bytes, SHA-256 `f96418534474e774...`; `results/cache/sent.jsonl` 78,604 bytes, SHA-256 `630f3bb19cd364fd...`. `make check` fails if these bytes change; they anchor later changes from the time that commit was first published, not from the time of the run.
 <!-- END freeze_record -->
-
 ## Where the detail is
 
 Everything is generated into `results/report.md` by the same code, from the same caches:

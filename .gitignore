@@ -8,3 +8,17 @@ results/tmp/
 data/mirror_subset.jsonl.gz
 results/models/hosted/run.lock
 results/models/cloud/run.lock
+/.env
+/.env.*
+/*.key
+/.openrouter_key
+experiments/**/REVIEW-*.md
+experiments/**/*.stdout
+experiments/**/full_run.out
+experiments/**/full.log
+experiments/**/.runner.lock
+experiments/**/broken_lines.txt
+experiments/**/.env
+experiments/**/.env.*
+experiments/**/*.key
+experiments/**/.openrouter_key

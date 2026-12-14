@@ -1,0 +1,5 @@
+{"at": "2026-12-08T13:10:42+00:00", "credits_remaining": 17.5924, "tag": "credits_before_pilot"}
+{"at": "2026-12-08T13:10:42+00:00", "limit": null, "tag": "before_pilot", "usage": 7.407619601}
+{"at": "2026-12-08T13:10:53+00:00", "limit": null, "tag": "after_pilot", "usage": 7.407619601}
+{"at": "2026-12-08T13:11:38+00:00", "limit": null, "tag": "before_full", "usage": 7.407973481}
+{"at": "2026-12-08T13:26:24+00:00", "limit": null, "tag": "after_full", "usage": 8.813639971}

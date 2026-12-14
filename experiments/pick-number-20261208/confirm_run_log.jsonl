@@ -1,0 +1,8 @@
+{"at": "2026-12-08T14:11:24+00:00", "event": "start", "todo": 420}
+{"at": "2026-12-08T14:11:34+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "claude-haiku-5-5", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:11:51+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "qwen/qwen3.8-27b", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:12:03+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "openai/gpt-5.6-luna", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:12:57+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "google/gemini-3.8-flash", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:13:09+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "claude-sonnet-5-5", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:14:19+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "google/gemini-3.1-pro-preview", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}
+{"at": "2026-12-08T14:14:38+00:00", "capped": false, "empty": 0, "error": 0, "event": "model_done", "model": "openai/gpt-5.6-sol", "ok": 60, "refusal": 0, "sent": 60, "unparsed": 0}

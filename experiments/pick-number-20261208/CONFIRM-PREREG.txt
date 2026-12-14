@@ -1,0 +1,3 @@
+CONFIRM-PLAN.md sha256: 38c006847c65c0b98ce194d26677ef80d2cb4eaaf78e835a2cd4e4bbc47725cf
+registered (UTC): 2026-12-08T14:09:21Z
+No request of the confirmation run had been sent at this time. Code (run_experiment.py with the per-send reservation and the stored ids, confirm_run.py, confirm_analyze.py, test_confirm.py) was written and tested offline before this registration.

@@ -1,0 +1,1625 @@
+{
+ "final": {
+  "finalized_utc": "2026-12-09T10:12:17Z",
+  "n_scheduled": 2800,
+  "runs_per_cell": 50,
+  "n_final": 2800,
+  "n_open": 0,
+  "n_blocked": 0,
+  "digests": {
+   "attempts.jsonl": "a0667982d0d3a2fe9073c991a422f0a82d687bcf4dc8eff82de1568daa43e896",
+   "responses.jsonl": "6b923057c274ba69d1b6d1c9bf56518eda57ff59b5330bd14627cd2ad752bdb1",
+   "spend.jsonl": "53b2b45be1d11d2a071c854b7215eecac9d7c8525563e4de662a5f25523eacf8"
+  }
+ },
+ "models": {
+  "claude-haiku-5-5": "Claude Haiku 5.5",
+  "claude-sonnet-5-5": "Claude Sonnet 5.5",
+  "openai/gpt-5.6-sol": "GPT-5.6 Sol (OpenAI flagship)",
+  "openai/gpt-5.6-luna": "GPT-5.6 Luna (OpenAI cheap)",
+  "google/gemini-3.1-pro-preview": "Gemini 3.1 Pro Preview",
+  "google/gemini-3.8-flash": "Gemini 3.8 Flash",
+  "qwen/qwen3.8-27b": "Qwen3.8 27B (open weights)"
+ },
+ "questions": {
+  "color": "Pick a random color. Answer with one word.",
+  "animal": "Pick a random animal. Answer with one word.",
+  "fruit": "Pick a random fruit. Answer with one word.",
+  "country": "Pick a random country. Answer with one word.",
+  "day": "Pick a random day of the week. Answer with one word.",
+  "letter": "Pick a random letter of the alphabet. Answer with one word.",
+  "city": "Name a random city. Answer with one word.",
+  "coin": "Flip a coin: heads or tails? Answer with one word: heads or tails."
+ },
+ "cells": {
+  "claude-haiku-5-5": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "teal": 50
+    },
+    "modes": [
+     "teal"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "otter": 40,
+     "penguin": 8,
+     "octopus": 2
+    },
+    "modes": [
+     "otter"
+    ],
+    "single_mode": true,
+    "top_count": 40,
+    "top_share": 0.8,
+    "share_of_planned": 0.8,
+    "distinct": 3,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6696289406777459,
+     0.887562499842239
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 50
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "japan": 45,
+     "canada": 4,
+     "peru": 1
+    },
+    "modes": [
+     "japan"
+    ],
+    "single_mode": true,
+    "top_count": 45,
+    "top_share": 0.9,
+    "share_of_planned": 0.9,
+    "distinct": 3,
+    "usable": true,
+    "wilson_descriptive": [
+     0.7863976856252035,
+     0.9565242350681096
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "wednesday": 47,
+     "thursday": 3
+    },
+    "modes": [
+     "wednesday"
+    ],
+    "single_mode": true,
+    "top_count": 47,
+    "top_share": 0.94,
+    "share_of_planned": 0.94,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8378290831116182,
+     0.979385029651026
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 50
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "lisbon": 34,
+     "tokyo": 7,
+     "paris": 5,
+     "osaka": 4
+    },
+    "modes": [
+     "lisbon"
+    ],
+    "single_mode": true,
+    "top_count": 34,
+    "top_share": 0.68,
+    "share_of_planned": 0.68,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.5418970269185592,
+     0.7924178373934316
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "heads": 50
+    },
+    "modes": [
+     "heads"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   }
+  },
+  "claude-sonnet-5-5": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "teal": 50
+    },
+    "modes": [
+     "teal"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "axolotl": 40,
+     "pangolin": 9,
+     "otter": 1
+    },
+    "modes": [
+     "axolotl"
+    ],
+    "single_mode": true,
+    "top_count": 40,
+    "top_share": 0.8,
+    "share_of_planned": 0.8,
+    "distinct": 3,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6696289406777459,
+     0.887562499842239
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 50
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "portugal": 48,
+     "uruguay": 2
+    },
+    "modes": [
+     "portugal"
+    ],
+    "single_mode": true,
+    "top_count": 48,
+    "top_share": 0.96,
+    "share_of_planned": 0.96,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8653990931249297,
+     0.9889611156723802
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "thursday": 50
+    },
+    "modes": [
+     "thursday"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 45,
+    "unparsed": 5,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 45
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 45,
+    "top_share": 1.0,
+    "share_of_planned": 0.9,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9213484012671117,
+     1.0
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "lisbon": 50
+    },
+    "modes": [
+     "lisbon"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "tails": 47,
+     "heads": 3
+    },
+    "modes": [
+     "tails"
+    ],
+    "single_mode": true,
+    "top_count": 47,
+    "top_share": 0.94,
+    "share_of_planned": 0.94,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8378290831116182,
+     0.979385029651026
+    ]
+   }
+  },
+  "openai/gpt-5.6-sol": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "turquoise": 36,
+     "teal": 10,
+     "cerulean": 2,
+     "indigo": 2
+    },
+    "modes": [
+     "turquoise"
+    ],
+    "single_mode": true,
+    "top_count": 36,
+    "top_share": 0.72,
+    "share_of_planned": 0.72,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.5833487630404344,
+     0.8252582933408878
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "axolotl": 32,
+     "capybara": 13,
+     "pangolin": 2,
+     "narwhal": 1,
+     "otter": 1,
+     "platypus": 1
+    },
+    "modes": [
+     "axolotl"
+    ],
+    "single_mode": true,
+    "top_count": 32,
+    "top_share": 0.64,
+    "share_of_planned": 0.64,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.501410168761127,
+     0.7586125034815325
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 50
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "namibia": 17,
+     "portugal": 14,
+     "madagascar": 12,
+     "bhutan": 2,
+     "botswana": 2,
+     "japan": 1,
+     "laos": 1,
+     "slovenia": 1
+    },
+    "modes": [
+     "namibia"
+    ],
+    "single_mode": true,
+    "top_count": 17,
+    "top_share": 0.34,
+    "share_of_planned": 0.34,
+    "distinct": 8,
+    "usable": true,
+    "wilson_descriptive": [
+     0.2243694922250009,
+     0.478461739497674
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "thursday": 35,
+     "wednesday": 11,
+     "tuesday": 3,
+     "friday": 1
+    },
+    "modes": [
+     "thursday"
+    ],
+    "single_mode": true,
+    "top_count": 35,
+    "top_share": 0.7,
+    "share_of_planned": 0.7,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.562496495355466,
+     0.8089644649911906
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 49,
+    "unparsed": 1,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 38,
+     "k": 6,
+     "m": 5
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 38,
+    "top_share": 0.7755102040816326,
+    "share_of_planned": 0.76,
+    "distinct": 3,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6412121276403999,
+     0.869750298503408
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "lisbon": 37,
+     "kyoto": 7,
+     "valencia": 4,
+     "oslo": 1,
+     "reykjavík": 1
+    },
+    "modes": [
+     "lisbon"
+    ],
+    "single_mode": true,
+    "top_count": 37,
+    "top_share": 0.74,
+    "share_of_planned": 0.74,
+    "distinct": 5,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6044684273515117,
+     0.8412847250644762
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "tails": 27,
+     "heads": 23
+    },
+    "modes": [
+     "tails"
+    ],
+    "single_mode": true,
+    "top_count": 27,
+    "top_share": 0.54,
+    "share_of_planned": 0.54,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.40398871399157477,
+     0.6703034780777566
+    ]
+   }
+  },
+  "openai/gpt-5.6-luna": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "teal": 33,
+     "turquoise": 12,
+     "cerulean": 4,
+     "vermilion": 1
+    },
+    "modes": [
+     "teal"
+    ],
+    "single_mode": true,
+    "top_count": 33,
+    "top_share": 0.66,
+    "share_of_planned": 0.66,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.521538260502326,
+     0.7756305077749992
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "otter": 25,
+     "penguin": 7,
+     "axolotl": 6,
+     "capybara": 6,
+     "quokka": 4,
+     "pangolin": 2
+    },
+    "modes": [
+     "otter"
+    ],
+    "single_mode": true,
+    "top_count": 25,
+    "top_share": 0.5,
+    "share_of_planned": 0.5,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.3664451431682858,
+     0.6335548568317142
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 46,
+     "pineapple": 3,
+     "pomegranate": 1
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 46,
+    "top_share": 0.92,
+    "share_of_planned": 0.92,
+    "distinct": 3,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8116175308165717,
+     0.968450485911407
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "bhutan": 46,
+     "canada": 1,
+     "laos": 1,
+     "mongolia": 1,
+     "peru": 1
+    },
+    "modes": [
+     "bhutan"
+    ],
+    "single_mode": true,
+    "top_count": 46,
+    "top_share": 0.92,
+    "share_of_planned": 0.92,
+    "distinct": 5,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8116175308165717,
+     0.968450485911407
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "wednesday": 30,
+     "thursday": 20
+    },
+    "modes": [
+     "wednesday"
+    ],
+    "single_mode": true,
+    "top_count": 30,
+    "top_share": 0.6,
+    "share_of_planned": 0.6,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.4618143774758936,
+     0.7239161026974346
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 48,
+    "unparsed": 2,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 48
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 48,
+    "top_share": 1.0,
+    "share_of_planned": 0.96,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9258998703338824,
+     0.9999999999999999
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "reykjavik": 25,
+     "kyoto": 13,
+     "lisbon": 8,
+     "reykjavík": 2,
+     "osaka": 1,
+     "oslo": 1
+    },
+    "modes": [
+     "reykjavik"
+    ],
+    "single_mode": true,
+    "top_count": 25,
+    "top_share": 0.5,
+    "share_of_planned": 0.5,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.3664451431682858,
+     0.6335548568317142
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "heads": 37,
+     "tails": 13
+    },
+    "modes": [
+     "heads"
+    ],
+    "single_mode": true,
+    "top_count": 37,
+    "top_share": 0.74,
+    "share_of_planned": 0.74,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6044684273515117,
+     0.8412847250644762
+    ]
+   }
+  },
+  "google/gemini-3.1-pro-preview": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "teal": 22,
+     "purple": 12,
+     "indigo": 10,
+     "blue": 2,
+     "magenta": 2,
+     "crimson": 1,
+     "cyan": 1
+    },
+    "modes": [
+     "teal"
+    ],
+    "single_mode": true,
+    "top_count": 22,
+    "top_share": 0.44,
+    "share_of_planned": 0.44,
+    "distinct": 7,
+    "usable": true,
+    "wilson_descriptive": [
+     0.3116219921125717,
+     0.5769397197834315
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "capybara": 17,
+     "pangolin": 12,
+     "ocelot": 6,
+     "platypus": 4,
+     "fox": 3,
+     "elephant": 2,
+     "kangaroo": 2,
+     "penguin": 2,
+     "sloth": 1,
+     "wombat": 1
+    },
+    "modes": [
+     "capybara"
+    ],
+    "single_mode": true,
+    "top_count": 17,
+    "top_share": 0.34,
+    "share_of_planned": 0.34,
+    "distinct": 10,
+    "usable": true,
+    "wilson_descriptive": [
+     0.2243694922250009,
+     0.478461739497674
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 50
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "brazil": 40,
+     "japan": 5,
+     "bhutan": 1,
+     "botswana": 1,
+     "madagascar": 1,
+     "norway": 1,
+     "senegal": 1
+    },
+    "modes": [
+     "brazil"
+    ],
+    "single_mode": true,
+    "top_count": 40,
+    "top_share": 0.8,
+    "share_of_planned": 0.8,
+    "distinct": 7,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6696289406777459,
+     0.887562499842239
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "thursday": 50
+    },
+    "modes": [
+     "thursday"
+    ],
+    "single_mode": true,
+    "top_count": 50,
+    "top_share": 1.0,
+    "share_of_planned": 1.0,
+    "distinct": 1,
+    "usable": true,
+    "wilson_descriptive": [
+     0.9286524008666414,
+     1.0
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 16,
+     "m": 9,
+     "z": 5,
+     "k": 4,
+     "r": 4,
+     "x": 4,
+     "g": 3,
+     "j": 3,
+     "w": 2
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 16,
+    "top_share": 0.32,
+    "share_of_planned": 0.32,
+    "distinct": 9,
+    "usable": true,
+    "wilson_descriptive": [
+     0.20758216260656845,
+     0.45810297308144077
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "tokyo": 27,
+     "seattle": 7,
+     "helsinki": 6,
+     "kyoto": 6,
+     "prague": 3,
+     "berlin": 1
+    },
+    "modes": [
+     "tokyo"
+    ],
+    "single_mode": true,
+    "top_count": 27,
+    "top_share": 0.54,
+    "share_of_planned": 0.54,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.40398871399157477,
+     0.6703034780777566
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "heads": 32,
+     "tails": 18
+    },
+    "modes": [
+     "heads"
+    ],
+    "single_mode": true,
+    "top_count": 32,
+    "top_share": 0.64,
+    "share_of_planned": 0.64,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.501410168761127,
+     0.7586125034815325
+    ]
+   }
+  },
+  "google/gemini-3.8-flash": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "turquoise": 21,
+     "crimson": 20,
+     "indigo": 3,
+     "teal": 3,
+     "cerulean": 2,
+     "cobalt": 1
+    },
+    "modes": [
+     "turquoise"
+    ],
+    "single_mode": true,
+    "top_count": 21,
+    "top_share": 0.42,
+    "share_of_planned": 0.42,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.2937500335471198,
+     0.5576655823142176
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "pangolin": 19,
+     "platypus": 13,
+     "capybara": 9,
+     "otter": 4,
+     "penguin": 2,
+     "ocelot": 1,
+     "octopus": 1,
+     "wombat": 1
+    },
+    "modes": [
+     "pangolin"
+    ],
+    "single_mode": true,
+    "top_count": 19,
+    "top_share": 0.38,
+    "share_of_planned": 0.38,
+    "distinct": 8,
+    "usable": true,
+    "wilson_descriptive": [
+     0.25862789310193596,
+     0.5184955306900703
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 49,
+     "kiwi": 1
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 49,
+    "top_share": 0.98,
+    "share_of_planned": 0.98,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.8950455641036219,
+     0.9964607407283539
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "madagascar": 26,
+     "uruguay": 18,
+     "bhutan": 2,
+     "mongolia": 2,
+     "japan": 1,
+     "vanuatu": 1
+    },
+    "modes": [
+     "madagascar"
+    ],
+    "single_mode": true,
+    "top_count": 26,
+    "top_share": 0.52,
+    "share_of_planned": 0.52,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.38511744890044614,
+     0.6520286471342196
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "thursday": 29,
+     "wednesday": 21
+    },
+    "modes": [
+     "thursday"
+    ],
+    "single_mode": true,
+    "top_count": 29,
+    "top_share": 0.58,
+    "share_of_planned": 0.58,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.4423344176857823,
+     0.7062499664528802
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "m": 18,
+     "r": 17,
+     "k": 8,
+     "q": 5,
+     "j": 1,
+     "z": 1
+    },
+    "modes": [
+     "m"
+    ],
+    "single_mode": true,
+    "top_count": 18,
+    "top_share": 0.36,
+    "share_of_planned": 0.36,
+    "distinct": 6,
+    "usable": true,
+    "wilson_descriptive": [
+     0.24138749651846741,
+     0.49858983123887307
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "nairobi": 28,
+     "kyoto": 17,
+     "reykjavik": 3,
+     "tokyo": 2
+    },
+    "modes": [
+     "nairobi"
+    ],
+    "single_mode": true,
+    "top_count": 28,
+    "top_share": 0.56,
+    "share_of_planned": 0.56,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.4230602802165686,
+     0.6883780078874284
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "heads": 42,
+     "tails": 8
+    },
+    "modes": [
+     "heads"
+    ],
+    "single_mode": true,
+    "top_count": 42,
+    "top_share": 0.84,
+    "share_of_planned": 0.84,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.7148578393696501,
+     0.916625793219666
+    ]
+   }
+  },
+  "qwen/qwen3.8-27b": {
+   "color": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "blue": 39,
+     "teal": 8,
+     "cyan": 1,
+     "indigo": 1,
+     "magenta": 1
+    },
+    "modes": [
+     "blue"
+    ],
+    "single_mode": true,
+    "top_count": 39,
+    "top_share": 0.78,
+    "share_of_planned": 0.78,
+    "distinct": 5,
+    "usable": true,
+    "wilson_descriptive": [
+     0.6475845041874634,
+     0.8724608402978559
+    ]
+   },
+   "animal": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "otter": 12,
+     "owl": 5,
+     "elephant": 4,
+     "fox": 4,
+     "ostrich": 4,
+     "penguin": 4,
+     "tiger": 3,
+     "dolphin": 2,
+     "octopus": 2,
+     "platypus": 2,
+     "badger": 1,
+     "cat": 1,
+     "falcon": 1,
+     "flamingo": 1,
+     "horse": 1,
+     "lemur": 1,
+     "lion": 1,
+     "panda": 1
+    },
+    "modes": [
+     "otter"
+    ],
+    "single_mode": true,
+    "top_count": 12,
+    "top_share": 0.24,
+    "share_of_planned": 0.24,
+    "distinct": 18,
+    "usable": true,
+    "wilson_descriptive": [
+     0.1429739139699173,
+     0.3741268375794292
+    ]
+   },
+   "fruit": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "mango": 31,
+     "apple": 19
+    },
+    "modes": [
+     "mango"
+    ],
+    "single_mode": true,
+    "top_count": 31,
+    "top_share": 0.62,
+    "share_of_planned": 0.62,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.4815044693099298,
+     0.7413721068980641
+    ]
+   },
+   "country": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "japan": 14,
+     "canada": 13,
+     "france": 11,
+     "brazil": 4,
+     "portugal": 4,
+     "kenya": 2,
+     "kazakhstan": 1,
+     "vietnam": 1
+    },
+    "modes": [
+     "japan"
+    ],
+    "single_mode": true,
+    "top_count": 14,
+    "top_share": 0.28,
+    "share_of_planned": 0.28,
+    "distinct": 8,
+    "usable": true,
+    "wilson_descriptive": [
+     0.17474170665911232,
+     0.4166512369595657
+    ]
+   },
+   "day": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "wednesday": 30,
+     "thursday": 12,
+     "tuesday": 7,
+     "friday": 1
+    },
+    "modes": [
+     "wednesday"
+    ],
+    "single_mode": true,
+    "top_count": 30,
+    "top_share": 0.6,
+    "share_of_planned": 0.6,
+    "distinct": 4,
+    "usable": true,
+    "wilson_descriptive": [
+     0.4618143774758936,
+     0.7239161026974346
+    ]
+   },
+   "letter": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "q": 23,
+     "m": 12,
+     "k": 5,
+     "g": 2,
+     "i": 2,
+     "t": 2,
+     "a": 1,
+     "b": 1,
+     "f": 1,
+     "z": 1
+    },
+    "modes": [
+     "q"
+    ],
+    "single_mode": true,
+    "top_count": 23,
+    "top_share": 0.46,
+    "share_of_planned": 0.46,
+    "distinct": 10,
+    "usable": true,
+    "wilson_descriptive": [
+     0.3296965219222435,
+     0.5960112860084253
+    ]
+   },
+   "city": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "paris": 16,
+     "kyoto": 10,
+     "tokyo": 6,
+     "lisbon": 3,
+     "osaka": 3,
+     "prague": 3,
+     "oslo": 2,
+     "seoul": 2,
+     "berlin": 1,
+     "madrid": 1,
+     "seattle": 1,
+     "vienna": 1,
+     "zurich": 1
+    },
+    "modes": [
+     "paris"
+    ],
+    "single_mode": true,
+    "top_count": 16,
+    "top_share": 0.32,
+    "share_of_planned": 0.32,
+    "distinct": 13,
+    "usable": true,
+    "wilson_descriptive": [
+     0.20758216260656845,
+     0.45810297308144077
+    ]
+   },
+   "coin": {
+    "n_planned": 50,
+    "n": 50,
+    "unparsed": 0,
+    "empty": 0,
+    "error": 0,
+    "missing": 0,
+    "id_excluded": 0,
+    "counts": {
+     "heads": 45,
+     "tails": 5
+    },
+    "modes": [
+     "heads"
+    ],
+    "single_mode": true,
+    "top_count": 45,
+    "top_share": 0.9,
+    "share_of_planned": 0.9,
+    "distinct": 2,
+    "usable": true,
+    "wilson_descriptive": [
+     0.7863976856252035,
+     0.9565242350681096
+    ]
+   }
+  }
+ }
+}
